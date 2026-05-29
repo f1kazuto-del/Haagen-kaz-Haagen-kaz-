@@ -1,0 +1,6 @@
+{
+  "name": "Mouse Cursor Customizer",
+  "description": "An interactive web application to upload, draw, customize, test, and export custom mouse cursors for Windows, Mac, or web pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
